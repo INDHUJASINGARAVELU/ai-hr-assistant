@@ -1,0 +1,26 @@
+Employees are allowed 12 casual leaves per year.
+Employees can take 10 sick leaves annually.
+Work from home is allowed 2 days per week.
+Office timing is 9 AM to 6 PM.
+Salary will be credited on the last working day of every month.
+Employees must inform leave at least one day before.
+Employees are allowed 12 casual leaves per year.
+Employees can take 10 sick leaves annually.
+Work from home is allowed 2 days per week.
+Office timing is 9 AM to 6 PM.
+Salary is credited on the last working day.
+Employees must inform leave one day in advance.
+Late coming is allowed only 3 times per month.
+Employees are eligible for bonuses based on performance.
+Performance reviews are conducted quarterly.
+Employees should maintain professional behavior at workplace.
+Dress code is formal from Monday to Thursday and casual on Friday.
+Employees must complete assigned tasks before deadlines.
+Annual leave can be carried forward for one year.
+Employees can apply leave through the HR portal.
+Medical leave requires valid proof.
+Employees must attend meetings on time.
+Work hours should be completed daily.
+Remote work requires manager approval.
+Employees are expected to follow company policies strictly.
+HR department handles all employee grievances.
